@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,100:1e293b&height=280&section=header&text=Pratik%20Solanki&fontSize=56&fontColor=f8fafc&fontAlignY=32&desc=AI%20%2F%20ML%20%2F%20Systems%20Engineer&descSize=20&descAlignY=52&animation=fadeIn" width="100%" />
+<!-- Animated waving header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0f172a&height=220&section=header&text=Pratik%20Solanki&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=AI%20%2F%20ML%20Systems%20%26%20Agent%20Infrastructure&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <br/>
 
-**Building production AI systems & open developer tools**
+<!-- Typing animation -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=780&lines=Building+production+AI+systems;Crash-resilient+agent+runtimes;Streaming+ML+%26+online+learning;Open+to+AI+%2F+ML+Platform+internships" alt="Typing SVG" />
 
-Open to AI • Machine Learning • ML Platform internships
+<br/><br/>
 
-<br/>
-
-<!-- Clean logo-only badges (no broken redirects) -->
+<!-- Contact badges (logo only where possible) -->
 <a href="mailto:pratiksolanki8080@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
@@ -29,12 +29,14 @@ Open to AI • Machine Learning • ML Platform internships
 
 ### About
 
-AI & Data Science student focused on turning models into reliable systems.  
-I care about clean architecture, streaming pipelines, online learning, and tools that other engineers actually enjoy using.
+AI & Data Science student focused on **turning models into reliable systems**.
+
+I care about clean architecture, streaming pipelines, online learning, hard budgets, and tools other engineers actually enjoy using.
 
 **Currently building**
+- **Durable Agent** — crash-resilient + hard-budget agent runtime in pure Rust
 - **Neural Pulse Engine** — real-time multimodal anomaly detection + adaptive forecasting
-- **Agent Forge** — open standard for portable AI agent skills (Claude Code, Cursor, OpenCode...)
+- **Agent Forge** — open standard for portable AI agent skills
 
 ---
 
@@ -42,21 +44,35 @@ I care about clean architecture, streaming pipelines, online learning, and tools
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <h3>🦀 Durable Agent</h3>
+      <a href="https://github.com/pratiksolanki8080-commits/durable-agent">
+        <img src="https://img.shields.io/github/stars/pratiksolanki8080-commits/durable-agent?style=flat&color=blue" alt="stars"/>
+      </a>
+      <br/><br/>
+      Crash-resilient agent runtime with hard micro-USD budgets.
+      <ul>
+        <li>Checkpoint after every step</li>
+        <li>Integer budget enforcement (LLM can't bypass)</li>
+        <li>Pure Rust, single binary</li>
+      </ul>
+      <a href="https://github.com/pratiksolanki8080-commits/durable-agent">View →</a>
+    </td>
+    <td width="33%" valign="top">
       <h3>⚡ Neural Pulse Engine</h3>
       <a href="https://github.com/pratiksolanki8080-commits/neural-pulse-engine">
         <img src="https://img.shields.io/github/stars/pratiksolanki8080-commits/neural-pulse-engine?style=flat&color=blue" alt="stars"/>
       </a>
       <br/><br/>
-      Production-style streaming anomaly detection & adaptive forecasting system.
+      Production-style streaming anomaly detection & forecasting.
       <ul>
-        <li>Hybrid Isolation Forest + LSTM Autoencoder</li>
+        <li>Isolation Forest + LSTM Autoencoder</li>
         <li>Online learning + drift-aware design</li>
-        <li>FastAPI + Streamlit + full evaluation pipeline</li>
+        <li>FastAPI + Streamlit + eval pipeline</li>
       </ul>
-      <a href="https://github.com/pratiksolanki8080-commits/neural-pulse-engine">View Repository →</a>
+      <a href="https://github.com/pratiksolanki8080-commits/neural-pulse-engine">View →</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>⚒ Agent Forge</h3>
       <a href="https://github.com/pratiksolanki8080-commits/agent-forge">
         <img src="https://img.shields.io/github/stars/pratiksolanki8080-commits/agent-forge?style=flat&color=blue" alt="stars"/>
@@ -64,11 +80,11 @@ I care about clean architecture, streaming pipelines, online learning, and tools
       <br/><br/>
       Open standard for portable AI agent skills.
       <ul>
-        <li>Write once → run on Claude / Cursor / OpenCode / Aider</li>
+        <li>Write once → Claude / Cursor / OpenCode</li>
         <li>Markdown + YAML skill format</li>
-        <li>CLI, adapters, versioning, starter skills</li>
+        <li>CLI + adapters + starter skills</li>
       </ul>
-      <a href="https://github.com/pratiksolanki8080-commits/agent-forge">View Repository →</a>
+      <a href="https://github.com/pratiksolanki8080-commits/agent-forge">View →</a>
     </td>
   </tr>
 </table>
@@ -78,40 +94,47 @@ I care about clean architecture, streaming pipelines, online learning, and tools
 ### Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,docker,postgres,redis,rust,typescript,linux,git&perline=10" />
+  </a>
 </p>
 
 <p align="center">
-  <b>Focus:</b> Streaming ML &nbsp;•&nbsp; Online Learning &nbsp;•&nbsp; Anomaly Detection &nbsp;•&nbsp; Agent Infrastructure &nbsp;•&nbsp; ML Platform
+  <b>Focus:</b> Streaming ML &nbsp;•&nbsp; Online Learning &nbsp;•&nbsp; Anomaly Detection &nbsp;•&nbsp; Agent Infrastructure &nbsp;•&nbsp; Durable Execution &nbsp;•&nbsp; ML Platform
 </p>
 
 ---
 
 ### Looking For
 
-AI / Machine Learning / ML Platform internships (and new-grad roles) at companies that ship real systems.
+AI / Machine Learning / ML Platform / Agent Infrastructure internships (and new-grad roles) at companies that ship real systems.
 
-I want to work on production ML, evaluation infrastructure, streaming pipelines, or developer tools for agents.
+I want to work on production ML, evaluation infrastructure, streaming pipelines, durable agent runtimes, or developer tools for agents.
 
 ---
 
 ### Stats
 
 <div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=pratiksolanki8080-commits&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=00000000" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiksolanki8080-commits&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=00000000" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pratiksolanki8080-commits&show_icons=true&theme=github_dark&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiksolanki8080-commits&layout=compact&theme=github_dark&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=pratiksolanki8080-commits&theme=transparent&hide_border=true&background=00000000&ring=58a6ff&fire=f78166&currStreakLabel=58a6ff" />
+  <img src="https://streak-stats.demolab.com/?user=pratiksolanki8080-commits&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=f78166&currStreakLabel=58a6ff" />
+</div>
+
+<br/>
+
+<!-- Contribution snake (works after first run of the action; falls back gracefully) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pratiksolanki8080-commits/pratiksolanki8080-commits/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pratiksolanki8080-commits/pratiksolanki8080-commits/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/pratiksolanki8080-commits/pratiksolanki8080-commits/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
 
 ---
@@ -120,6 +143,6 @@ I want to work on production ML, evaluation infrastructure, streaming pipelines,
 
 **Building things that last.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0f172a,100:1e293b&height=140&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0f172a&height=120&section=footer" width="100%" />
 
 </div>
