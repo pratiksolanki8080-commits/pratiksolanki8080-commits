@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e293b&height=200&section=header&text=Pratik%20Solanki&fontSize=48&fontColor=f8fafc&fontAlignY=40&desc=AI%20Systems%20%C2%B7%20Agent%20Infrastructure&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e293b&height=200&section=header&text=Pratik%20Solanki&fontSize=48&fontColor=f8fafc&fontAlignY=40&desc=AI%20Systems%20%C2%B7%20Agent%20Infrastructure%20%C2%B7%20Security&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+hard+guarantees+for+AI+agents;Open+to+AI+%2F+ML+Platform+internships" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+hard+guarantees+for+AI+agents;Tools+security+engineers+actually+run;Open+to+internships" alt="Typing" />
 
 <br/><br/>
 
@@ -22,9 +22,9 @@
 
 ### About
 
-I build **hard guarantees** for AI agents — things the model is not allowed to negotiate: budgets, recovery, and control flow.
+I build **hard guarantees** for AI agents and **practical tools** for security engineers.
 
-Currently focused on making long-running agents survivable and financially bounded.
+Focus: budgets/recovery agents cannot negotiate, and secret-leak triage that doesn’t waste your afternoon.
 
 ---
 
@@ -32,10 +32,10 @@ Currently focused on making long-running agents survivable and financially bound
 
 | Project | What it is |
 |---------|------------|
-| **[Agent Kill Switch](https://github.com/pratiksolanki8080-commits/agent-kill-switch)** | Hard money + time + permission ceilings agents cannot bypass. Public demo of an agent getting killed mid-spend. |
-| **[Durable Agent](https://github.com/pratiksolanki8080-commits/durable-agent)** | Crash-resilient runtime with integer micro-USD budgets and exact resume. |
+| **[Agent Kill Switch](https://github.com/pratiksolanki8080-commits/agent-kill-switch)** | Hard money + time + permission ceilings agents cannot bypass. |
+| **[ShadowScan](https://github.com/pratiksolanki8080-commits/shadowscan)** | Find secrets in git history and working tree — built for security engineers who hate noise. |
+| **[Durable Agent](https://github.com/pratiksolanki8080-commits/durable-agent)** | Crash-resilient runtime with integer micro-USD budgets. |
 | **[Neural Pulse Engine](https://github.com/pratiksolanki8080-commits/neural-pulse-engine)** | Streaming anomaly detection + adaptive forecasting. |
-| **[Agent Forge](https://github.com/pratiksolanki8080-commits/agent-forge)** | Portable skill standard for coding agents. |
 
 ---
 
@@ -49,7 +49,7 @@ Currently focused on making long-running agents survivable and financially bound
 
 ### Looking for
 
-**AI / ML Platform / Agent Infrastructure internships** at teams that ship real systems.
+**AI / ML Platform / Agent Infrastructure / Security tooling internships** at teams that ship real systems.
 
 ---
 
@@ -60,7 +60,7 @@ Currently focused on making long-running agents survivable and financially bound
 
 <br/><br/>
 
-**Hard limits. Real recovery. No surprises.**
+**Hard limits. Real recovery. Less noise.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e293b&height=100&section=footer" width="100%" />
 
