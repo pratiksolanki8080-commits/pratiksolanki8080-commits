@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-<!-- Contact badges (logo only where possible) -->
+<!-- Contact + visitor -->
 <a href="mailto:pratiksolanki8080@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
@@ -22,6 +22,8 @@
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 &nbsp;
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=pratiksolanki8080-commits&style=for-the-badge&color=0d1117&label=Profile+views" alt="Profile views"/>
 
 </div>
 
@@ -107,7 +109,7 @@ I care about clean architecture, streaming pipelines, online learning, hard budg
 
 ### Looking For
 
-AI / Machine Learning / ML Platform / Agent Infrastructure internships (and new-grad roles) at companies that ship real systems.
+**Open to AI / ML / ML Platform / Agent Infrastructure internships** (and new-grad roles) at companies that ship real systems.
 
 I want to work on production ML, evaluation infrastructure, streaming pipelines, durable agent runtimes, or developer tools for agents.
 
@@ -128,7 +130,7 @@ I want to work on production ML, evaluation infrastructure, streaming pipelines,
 
 <br/>
 
-<!-- Contribution snake (works after first run of the action; falls back gracefully) -->
+<!-- Contribution snake (run the Generate Snake workflow once) -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pratiksolanki8080-commits/pratiksolanki8080-commits/output/github-contribution-grid-snake-dark.svg" />
