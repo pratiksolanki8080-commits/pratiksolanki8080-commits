@@ -1,67 +1,77 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e293b&height=200&section=header&text=Pratik%20Solanki&fontSize=48&fontColor=f8fafc&fontAlignY=40&desc=AI%20Systems%20%C2%B7%20Agent%20Infrastructure%20%C2%B7%20Security&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,55:172554,100:0f766e&height=190&section=header&text=Pratik%20Solanki&fontSize=46&fontColor=f8fafc&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Applied%20ML%20%7C%20Agent%20Systems&descSize=15&descAlignY=59&animation=fadeIn" width="100%" alt="Pratik Solanki profile banner" />
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+useful+AI+and+developer+tools;Exploring+ML+systems+and+agent+reliability;Python+%2B+Rust+%7C+Learning+by+shipping" alt="Animated introduction" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+hard+guarantees+for+AI+agents;Tools+security+engineers+actually+run;Open+to+internships" alt="Typing" />
-
-<br/><br/>
-
-<a href="mailto:pratiksolanki8080@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-&nbsp;
-<a href="https://github.com/pratiksolanki8080-commits"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-&nbsp;
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=pratiksolanki8080-commits&style=for-the-badge&color=0d1117&label=Profile+views" alt="views"/>
+<p>
+  <a href="mailto:pratiksolanki8080@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-informational?style=flat-square&logo=gmail" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/pratik-solanki-1a6552450/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://github.com/pratiksolanki8080-commits"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+</p>
 
 </div>
 
 ---
 
-### About
+## About
 
-I build **hard guarantees** for AI agents and **practical tools** for security engineers.
+I'm an **Artificial Intelligence & Data Science undergraduate** interested in building practical software at the intersection of **machine learning, AI-agent infrastructure, and developer tooling**.
 
-Focus: budgets/recovery agents cannot negotiate, and secret-leak triage that doesn’t waste your afternoon.
+I learn by building end-to-end projects: shaping an idea, designing its interfaces, implementing the core logic, writing tests, and documenting limitations honestly.
 
----
+- **Current interests:** applied ML, reliable AI agents, backend engineering, and security tooling.
+- **Languages:** Python and Rust.
+- **Open to:** internships, collaborative projects, and feedback on my work.
 
-### Featured
+## Selected projects
 
-| Project | What it is |
-|---------|------------|
-| **[Agent Kill Switch](https://github.com/pratiksolanki8080-commits/agent-kill-switch)** | Hard money + time + permission ceilings agents cannot bypass. |
-| **[ShadowScan](https://github.com/pratiksolanki8080-commits/shadowscan)** | Find secrets in git history and working tree — built for security engineers who hate noise. |
-| **[Durable Agent](https://github.com/pratiksolanki8080-commits/durable-agent)** | Crash-resilient runtime with integer micro-USD budgets. |
-| **[Neural Pulse Engine](https://github.com/pratiksolanki8080-commits/neural-pulse-engine)** | Streaming anomaly detection + adaptive forecasting. |
+| Project | What it does | Built with |
+|---|---|---|
+| [Neural Pulse Engine](https://github.com/pratiksolanki8080-commits/neural-pulse-engine) | Time-series anomaly-detection and adaptive-forecasting prototype with an API and dashboard. | Python, PyTorch, scikit-learn, FastAPI |
+| [Agent Kill Switch](https://github.com/pratiksolanki8080-commits/agent-kill-switch) | Enforces explicit spend, time, tool-permission, and retry limits around agent steps. | Python, pytest |
+| [Forge Crew](https://github.com/pratiksolanki8080-commits/forge-crew) | Coordinates multiple role-based agents through a shared blackboard and execution limits. | Python |
+| [ShadowScan](https://github.com/pratiksolanki8080-commits/shadowscan) | Scans working trees and Git history for common secret patterns, with redacted findings. | Python, Git |
+| [Durable Agent](https://github.com/pratiksolanki8080-commits/durable-agent) | Rust workflow-runtime prototype with provider abstractions, bounded retries, budget accounting, and checkpoint storage. | Rust, Tokio |
+| [Agent Forge](https://github.com/pratiksolanki8080-commits/agent-forge) | Experiments with a portable format and CLI for reusable AI-agent skills. | Python, Pydantic, YAML |
+| [HardLock](https://github.com/pratiksolanki8080-commits/HardLock) | Windows focus-session utility with a countdown and session recovery on relaunch. | Python, Windows |
 
----
+> These are evolving portfolio projects. Each repository documents its current implementation and known limitations; features marked as planned are not presented as completed.
 
-### Stack
+## Technical toolkit
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,pytorch,fastapi,docker,postgres,redis,typescript,linux,git&perline=10" />
-</p>
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
----
+**Machine learning & data**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![River](https://img.shields.io/badge/River-Online%20ML-52796F?style=flat-square)
 
-### Looking for
+**Backend & engineering tools**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-**AI / ML Platform / Agent Infrastructure / Security tooling internships** at teams that ship real systems.
+## What I value
+
+- **Correctness over claims:** clear behavior, tests, and documented limitations.
+- **Useful abstractions:** small interfaces that solve a real problem.
+- **Reproducibility:** setup instructions and runnable examples.
+- **Continuous improvement:** feedback, iteration, and readable code.
 
 ---
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=pratiksolanki8080-commits&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiksolanki8080-commits&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+### Contribution activity
 
-<br/><br/>
+<img src="https://raw.githubusercontent.com/pratiksolanki8080-commits/pratiksolanki8080-commits/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" width="100%" />
 
-**Hard limits. Real recovery. Less noise.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e293b&height=100&section=footer" width="100%" />
+<sub>Thanks for visiting. Feel free to explore a repository or reach out.</sub>
 
 </div>
