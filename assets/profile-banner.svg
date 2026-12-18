@@ -39,6 +39,13 @@
   <text x="786" y="205" fill="#64748b">03</text><text x="814" y="205" fill="#c4b5fd">    def</text><text x="852" y="205" fill="#93c5fd">ship</text><text x="884" y="205" fill="#e2e8f0">(self):</text>
   <text x="786" y="232" fill="#64748b">04</text><text x="814" y="232" fill="#86efac">        return</text><text x="898" y="232" fill="#e2e8f0">"keep building"</text>
 </g>
+<rect id="cursor" x="1104" y="219" width="7" height="16" rx="1" fill="#5eead4">
+  <animate attributeName="opacity" values="1;0.1;1" dur="1.05s" repeatCount="indefinite"/>
+</rect>
+<circle cx="970" cy="222" r="5" fill="#5eead4" opacity=".55">
+  <animate attributeName="r" values="4;8;4" dur="2.4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".35;.9;.35" dur="2.4s" repeatCount="indefinite"/>
+</circle>
 <text x="76" y="296" fill="#7890ad" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2">PYTHON  /  RUST  /  MACHINE LEARNING  /  RELIABLE SOFTWARE</text>
 <path d="M1106 295H1150" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
 </svg>
