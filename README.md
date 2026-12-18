@@ -43,7 +43,7 @@ I like understanding how things work by building small systems, testing them, an
 ## 🛠️ Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,rust,pytorch,docker,git,github,vscode&theme=dark" alt="Python, C++, Rust, PyTorch, Docker, Git, GitHub and VS Code" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,rust,pytorch,sklearn,fastapi,docker,git,github,vscode&perline=10&theme=dark" alt="Python, C++, Rust, PyTorch, scikit-learn, FastAPI, Docker, Git, GitHub and VS Code" />
 </p>
 
 **Languages:** Python · C++ · Rust  
