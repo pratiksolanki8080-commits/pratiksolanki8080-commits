@@ -68,10 +68,15 @@ I learn by building end-to-end projects: shaping an idea, designing its interfac
 
 <div align="center">
 
-### Contribution activity
+### GitHub activity
 
-<img src="https://raw.githubusercontent.com/pratiksolanki8080-commits/pratiksolanki8080-commits/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" width="100%" />
+<div align="center">
 
-<sub>Thanks for visiting. Feel free to explore a repository or reach out.</sub>
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=pratiksolanki8080-commits&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratiksolanki8080-commits&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+
+<sub>Thanks for visiting. Explore a repository or reach out.</sub>
+
+</div>
 
 </div>
